@@ -9,8 +9,8 @@ Install Go 1.25.0 or later. The project uses only the Go standard library.
 Clone the repository and enter its directory. Replace `<repository-url>` with the repository link.
 
 ```sh
-git clone https://gitea.kood.tech/nadezdakorepanova/prettifier prettifier
-cd prettifier
+git clone https://github.com/Nadezda-K/itinerary-prettifier.git
+cd itinerary-prettifier
 ```
 
 Run the tool directly with `go run .` or build a standalone executable:
