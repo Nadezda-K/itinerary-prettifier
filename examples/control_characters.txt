@@ -1,0 +1,8 @@
+Line 1 before vertical tabLine 2 after vertical tab
+Line 3 before form feedLine 4 after form feed
+Line 5 before carriage return
+Line 6 after carriage return
+Combined D(2026-11-24T16:50+02:00)after_vafter_f
+after_r
+
+Combined D(2026-11-24T16:50+02:00)after_vafter_f
